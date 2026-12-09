@@ -28,7 +28,7 @@ class MainActivity : Activity() {
     private lateinit var tvResult: TextView
     private lateinit var tvWebUrl: TextView
 
-    private val url get() = Prefs(this).webUrl
+    private val url get() = Prefs.webUrl(this)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

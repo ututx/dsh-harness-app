@@ -12,7 +12,7 @@ object SuExecutor {
      */
     fun exec(cmd: String): String {
         return try {
-            val pb = ProcessBuilder(arrayOf("su", "-c", cmd))
+            val pb = ProcessBuilder(listOf("su", "-c", cmd))
             pb.redirectErrorStream(true) // stderr 并入 stdout，避免阻塞
             val proc = pb.start()
             val reader = BufferedReader(InputStreamReader(proc.inputStream))
