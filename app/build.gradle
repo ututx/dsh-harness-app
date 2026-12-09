@@ -1,0 +1,44 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.dsh.container'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId 'com.dsh.container'
+        minSdk 26
+        targetSdk 33
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    buildTypes {
+        debug {
+            // debug 构建同样走 apksigner 签名（见 README 构建步骤）
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+// 纯 framework 依赖：直接引用本地 android.jar，不走 maven 依赖
+dependencies {
+    implementation files("${androidSdk}/platforms/android-33/android.jar")
+}
