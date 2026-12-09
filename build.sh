@@ -16,7 +16,7 @@ if ! command -v "$GRADLE_BIN" >/dev/null 2>&1; then
     exit 1
 fi
 cd "$PROJECT"
-"$GRADLE_BIN" clean assembleDebug
+"$GRADLE_BIN" clean assembleDebug --no-build-cache
 
 echo "== 2. 签名（debug keystore + apksigner）="
 KS=$PROJECT/debug.keystore
