@@ -4,7 +4,7 @@
 set -e
 
 SDK=${ANDROID_HOME:-/opt/android-sdk}
-PROJECT=/root/workspace/dsh-android-app
+PROJECT=$(git rev-parse --show-toplevel 2>/dev/null || pwd)
 OUT=$PROJECT/app/build/outputs/apk/debug
 
 mkdir -p "$SDK"
