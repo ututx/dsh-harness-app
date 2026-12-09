@@ -2,7 +2,7 @@ name: apk
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
     paths: [ 'app/**', 'build.gradle', 'settings.gradle', 'gradle.properties', '.github/workflows/apk.yml' ]
   workflow_dispatch:
 
