@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+id btnCopy
+id btnRefresh
+id btnRestart
+id btnSave
+id btnSettings
+id btnStart
+id btnStop
+id etWebUrl
+id swBootStart
+id toolbar
+id tvResult
+id tvStatus
+id tvWebUrl
+id webView
+layout activity_main
+layout activity_settings
+string app_name
+string settings_title
+style AppTheme

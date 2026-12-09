@@ -1,0 +1,98 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:2:1-41:12
+MERGED from [com.android.databinding:viewbinding:8.5.2] /root/.gradle/caches/transforms-4/358a6ad66d3a615b1b06f1d81917755a/transformed/viewbinding-8.5.2/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:4:22-64
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:5:5-81
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:5:22-78
+application
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:7:5-40:19
+INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:7:5-40:19
+	android:extractNativeLibs
+		INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml
+	android:supportsRtl
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:9:9-41
+	android:allowBackup
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:11:9-40
+	android:usesCleartextTraffic
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:12:9-44
+activity#com.dsh.container.MainActivity
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:14:9-22:20
+	android:exported
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:16:13-36
+	android:configChanges
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:17:13-74
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:15:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:18:13-21:29
+action#android.intent.action.MAIN
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:19:17-69
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:19:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:20:17-77
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:20:27-74
+activity#com.dsh.container.SettingsActivity
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:24:9-27:54
+	android:label
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:27:13-51
+	android:exported
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:26:13-37
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:25:13-45
+receiver#com.dsh.container.BootReceiver
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:30:9-39:20
+	android:enabled
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:33:13-35
+	android:exported
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:32:13-36
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:31:13-41
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.LOCKED_BOOT_COMPLETED+action:name:android.intent.action.QUICKBOOT_POWERON
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:34:13-38:29
+	android:priority
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:34:28-50
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:35:17-79
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:35:25-76
+action#android.intent.action.LOCKED_BOOT_COMPLETED
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:36:17-86
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:36:25-83
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml:37:25-79
+uses-sdk
+INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml
+INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml
+MERGED from [com.android.databinding:viewbinding:8.5.2] /root/.gradle/caches/transforms-4/358a6ad66d3a615b1b06f1d81917755a/transformed/viewbinding-8.5.2/AndroidManifest.xml:5:5-44
+MERGED from [com.android.databinding:viewbinding:8.5.2] /root/.gradle/caches/transforms-4/358a6ad66d3a615b1b06f1d81917755a/transformed/viewbinding-8.5.2/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /root/workspace/dsh-android-app/app/src/main/AndroidManifest.xml

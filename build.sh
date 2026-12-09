@@ -6,9 +6,8 @@ set -e
 SDK=${ANDROID_HOME:-/opt/android-sdk}
 PROJECT=$(git rev-parse --show-toplevel 2>/dev/null || pwd)
 OUT=$PROJECT/app/build/outputs/apk/debug
-
-mkdir -p "$SDK"
 export ANDROID_HOME=$SDK
+unset ANDROID_SDK_ROOT
 
 echo "== 1. Gradle 构建 =="
 GRADLE_BIN=${GRADLE_BIN:-gradle}
